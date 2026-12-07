@@ -1,0 +1,2 @@
+# Portfólio digital — prévia
+Site estático. Configure WhatsApp em app.js. As prévias incorporam os sites originais, não são screenshots; podem ser bloqueadas pelo provedor. Não há StreetMob. Antes da publicação final: capturas reais autorizadas, classificação dos projetos, marca, contato, testes, SEO e revisão de serviços. Sem painel administrativo ou rastreamento. Execute servidor HTTP local para testar.
